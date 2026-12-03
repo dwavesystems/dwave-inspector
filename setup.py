@@ -31,7 +31,6 @@ classifiers = [
     'Operating System :: OS Independent',
     'Development Status :: 3 - Alpha',
     'Programming Language :: Python :: 3',
-    'Programming Language :: Python :: 3.10',
     'Programming Language :: Python :: 3.11',
     'Programming Language :: Python :: 3.12',
     'Programming Language :: Python :: 3.13',
@@ -40,7 +39,7 @@ classifiers = [
 
 packages = find_namespace_packages(include=['dwave.*'])
 
-python_requires = '>=3.10'
+python_requires = '>=3.11'
 
 setup(
     name=package_info['__package_name__'],
