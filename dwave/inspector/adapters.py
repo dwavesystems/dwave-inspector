@@ -125,6 +125,9 @@ def solver_data_postprocessed(solver, inplace=False):
     # add missing but used properties
     data['properties'].setdefault('topology', _get_solver_topology(solver))
 
+    # shim the solver id (now derived from identity)
+    data.setdefault('id', _get_solver_id(solver))
+
     # remove unused properties
     unused = {'anneal_offset_ranges'}
     for key in unused:

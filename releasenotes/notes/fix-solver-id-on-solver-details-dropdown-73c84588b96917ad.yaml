@@ -1,0 +1,7 @@
+---
+fixes:
+  - |
+    Correctly derive solver name/id from solver identity instead of displaying
+    "N/A" (in solver details dropdown) for solvers using the SAPI v3 metadata
+    format (identity field).
+    See `#195 <https://github.com/dwavesystems/dwave-inspector/issues/195>`_.
