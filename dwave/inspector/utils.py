@@ -22,8 +22,8 @@ from importlib.metadata import EntryPoint, DistributionFinder, Distribution
 from typing import Sequence, Callable, Optional, Union, Dict, Any
 from urllib.parse import urlparse, ParseResult
 
+import meteorjson as orjson
 from flask.json.provider import JSONProvider
-import orjson
 
 __all__ = [
     'itemsgetter', 'annotated', 'OrJSONProvider', 'patch_entry_points',

@@ -17,7 +17,7 @@ install_requires = [
     'dwave-cloud-client>=0.13.0,<0.15.0',
     'Flask>=2.2,<4',
     'numpy',
-    'orjson>=3.10.0',
+    'meteorjson>=3.13,<4',  # security-patched orjson drop-in (supported until May 2027)
     # dwave-inspectorapp==0.3.3
 ]
 
