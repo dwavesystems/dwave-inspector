@@ -1,0 +1,7 @@
+---
+security:
+  - |
+    Replace ``orjson`` dependency with a temporary security fork, ``meteorjson``,
+    due to multiple unpatched critical vulnerabilities in ``orjson``
+    (CVE-2026-111182, CVE-2026-111186, CVE-2026-111189, VU#691395).
+    See `#199 <https://github.com/dwavesystems/dwave-inspector/issues/199>`_.
